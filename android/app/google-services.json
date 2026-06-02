@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "292459724148",
+    "project_id": "bridgemind-af9a0",
+    "storage_bucket": "bridgemind-af9a0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:292459724148:android:b1e4c5bf15facf86c78021",
+        "android_client_info": {
+          "package_name": "com.bridgemind.app.bridgemind"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3eHMwKuioBs62IoEwQgP3zC09Qer_YhA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
